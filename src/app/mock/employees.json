@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "employee_code": "EMP001",
+      "name": "Rahul Sharma",
+      "department": "Engineering",
+      "designation": "Senior Developer",
+      "profile_image_path": "/mock/avatars/emp001.jpg",
+      "is_active": true,
+      "attendance_summary": { "total_days": 22, "present_days": 20, "avg_hours": 8.5 }
+    },
+    {
+      "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "employee_code": "EMP002",
+      "name": "Priya Patel",
+      "department": "Marketing",
+      "designation": "Marketing Lead",
+      "profile_image_path": "/mock/avatars/emp002.jpg",
+      "is_active": true,
+      "attendance_summary": { "total_days": 22, "present_days": 21, "avg_hours": 8.2 }
+    },
+    {
+      "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "employee_code": "EMP003",
+      "name": "Amit Kumar",
+      "department": "HR",
+      "designation": "HR Manager",
+      "profile_image_path": "/mock/avatars/emp003.jpg",
+      "is_active": true,
+      "attendance_summary": { "total_days": 22, "present_days": 19, "avg_hours": 7.9 }
+    },
+    {
+      "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+      "employee_code": "EMP004",
+      "name": "Sneha Reddy",
+      "department": "Finance",
+      "designation": "Accountant",
+      "profile_image_path": "/mock/avatars/emp004.jpg",
+      "is_active": true,
+      "attendance_summary": { "total_days": 22, "present_days": 22, "avg_hours": 9.1 }
+    },
+    {
+      "id": "e5f6a7b8-c9d0-1234-efab-345678901234",
+      "employee_code": "EMP005",
+      "name": "Vikram Singh",
+      "department": "Engineering",
+      "designation": "Backend Developer",
+      "profile_image_path": "/mock/avatars/emp005.jpg",
+      "is_active": true,
+      "attendance_summary": { "total_days": 22, "present_days": 18, "avg_hours": 7.5 }
+    }
+  ],
+  "total": 45,
+  "page": 1,
+  "pages": 9
+}

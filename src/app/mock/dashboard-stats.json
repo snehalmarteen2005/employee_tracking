@@ -1,0 +1,28 @@
+{
+  "total_employees": 45,
+  "present_today": 40,
+  "absent_today": 5,
+  "average_hours": 7.8,
+  "late_arrivals": 3,
+  "videos_processed": 12,
+  "department_breakdown": [
+    { "department": "Engineering", "present": 15, "absent": 1 },
+    { "department": "Marketing", "present": 8, "absent": 2 },
+    { "department": "HR", "present": 5, "absent": 0 },
+    { "department": "Finance", "present": 6, "absent": 1 },
+    { "department": "Operations", "present": 6, "absent": 1 }
+  ],
+  "weekly_trend": [
+    { "day": "Mon", "present": 42, "absent": 3 },
+    { "day": "Tue", "present": 40, "absent": 5 },
+    { "day": "Wed", "present": 43, "absent": 2 },
+    { "day": "Thu", "present": 39, "absent": 6 },
+    { "day": "Fri", "present": 40, "absent": 5 }
+  ],
+  "recent_activity": [
+    { "employee_name": "Rahul Sharma", "event": "entry", "time": "09:02 AM", "zone": "Main Entrance" },
+    { "employee_name": "Priya Patel", "event": "entry", "time": "09:05 AM", "zone": "Main Entrance" },
+    { "employee_name": "Amit Kumar", "event": "zone_change", "time": "10:30 AM", "zone": "Cafeteria" },
+    { "employee_name": "Sneha Reddy", "event": "exit", "time": "06:15 PM", "zone": "Main Entrance" }
+  ]
+}

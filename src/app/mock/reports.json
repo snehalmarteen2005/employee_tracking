@@ -1,0 +1,26 @@
+{
+  "daily_report": {
+    "date": "2026-06-16",
+    "total_employees": 45,
+    "present": 40,
+    "absent": 5,
+    "average_hours": 7.8,
+    "late_arrivals": 3,
+    "early_departures": 2,
+    "records": [
+      { "employee_code": "EMP001", "name": "Rahul Sharma", "entry": "09:02", "exit": "18:10", "hours": 9.13, "status": "present" },
+      { "employee_code": "EMP002", "name": "Priya Patel", "entry": "08:50", "exit": "17:45", "hours": 8.92, "status": "present" },
+      { "employee_code": "EMP003", "name": "Amit Kumar", "entry": "09:30", "exit": "15:00", "hours": 5.5, "status": "partial" },
+      { "employee_code": "EMP004", "name": "Sneha Reddy", "entry": "08:45", "exit": "18:30", "hours": 9.75, "status": "present" },
+      { "employee_code": "EMP005", "name": "Vikram Singh", "entry": "—", "exit": "—", "hours": 0, "status": "absent" }
+    ]
+  },
+  "weekly_summary": {
+    "week_start": "2026-06-10",
+    "total_working_days": 5,
+    "average_attendance_rate": 88.9,
+    "average_hours_per_day": 7.8,
+    "most_punctual": "Sneha Reddy",
+    "most_absent": "Vikram Singh"
+  }
+}

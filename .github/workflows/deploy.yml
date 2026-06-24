@@ -1,0 +1,37 @@
+name: Deploy with Docker Compose
+
+on:
+  push:
+    branches:
+      - main
+      - backend
+      - devops
+      - changes
+      - aditya-feature-face-recognition
+      - employee_report_generation
+      - feat/detection-module4
+      - k8s-setup
+      - video-processing
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Show which branch triggered deploy
+        run: echo "Deploying branch ${{ github.ref_name }}"
+
+      - name: Stop old containers
+        run: docker compose down
+
+      - name: Build with no cache
+        run: docker compose build --no-cache
+
+      - name: Start containers
+        run: docker compose up -d
+
+      - name: Clean up unused images
+        run: docker image prune -f

@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Build outputs
+.next/
+dist/
+build/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Storage (runtime files)
+storage/videos/*
+storage/frames/*
+storage/faces/*
+storage/exports/*
+!storage/**/.gitkeep
+
+# AI model weights
+*.pt
+*.onnx
+*.pth
+*.pkl
+!ai_pipeline/models_ai.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test
+coverage/
+.pytest_cache/
+htmlcov/
+
+# Docker
+postgres_data/
